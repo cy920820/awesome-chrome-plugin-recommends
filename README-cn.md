@@ -107,6 +107,7 @@
 
 - [Google Mail Checker](https://chrome.google.com/webstore/detail/google-mail-checker/mihcahmgecmbnbcchbopgniflfhgnkff) - 显示 Google Mail 收件箱中的未读邮件数。
 - [Checker Plus for Gmail™](https://chrome.google.com/webstore/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj) - 无需打开 Gmail 或 Inbox，即可收到桌面邮件通知，方便地查看、收听或删除邮件，并且支持多账户。
+- [WA Folders](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20261230-cy-chrome-plugin-recommends) - 为 WhatsApp Web 添加文件夹标签、搜索和聊天导出功能。
 
 ## 新闻与天气
 
