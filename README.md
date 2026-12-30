@@ -110,6 +110,7 @@
 
 - [Google Mail Checker](https://chrome.google.com/webstore/detail/google-mail-checker/mihcahmgecmbnbcchbopgniflfhgnkff) - Shows the number of unread messages in your Google Mail inbox.
 - [Checker Plus for Gmail™](https://chrome.google.com/webstore/detail/checker-plus-for-gmail/oeopbcgkkoapgobdbedcemjljbihmemj) - Receive email notifications on your desktop without having to open Gmail or Inbox, easily view, listen to or delete messages, and support multiple accounts.
+- [WA Folders](https://chromewebstore.google.com/detail/hahfpdlfieloofgjhanljbbnakinfhil?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20261230-cy-chrome-plugin-recommends) - Adds folder tabs, search, and chat export for WhatsApp Web.
 
 ## News And Weather
 
